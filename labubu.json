@@ -1,12 +1,10 @@
 {
   "type": "micro",
   "wake_word": "labubu",
-  "author": "",
-  "website": "",
-  "model": "labubu.tflite",
-  "trained_languages": [
-    "lt"
-  ],
+  "author": "mixedd-beep",
+  "website": "https://github.com/mixedd-beep/labubu",
+  "model": "https://raw.githubusercontent.com/mixedd-beep/labubu/main/labubu.tflite",
+  "trained_languages": ["lt"],
   "version": 2,
   "micro": {
     "probability_cutoff": 0.9,
